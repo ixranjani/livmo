@@ -96,7 +96,7 @@
                 </div>
             </div>
         </div>
-        <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
+        <!-- <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
             <div class="card stats-card card-2">
                 <div class="card-body">
                     <div class="d-flex justify-content-between align-items-center">
@@ -111,7 +111,7 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div> -->
         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
             <div class="card stats-card card-3">
                 <div class="card-body">
@@ -128,7 +128,7 @@
                 </div>
             </div>
         </div>
-        <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
+        <!-- <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
             <div class="card stats-card card-4">
                 <div class="card-body">
                     <div class="d-flex justify-content-between align-items-center">
@@ -143,7 +143,7 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div> -->
     </div>
 
     <!-- Charts Side-by-Side -->
@@ -152,7 +152,7 @@
         <div class="col-xl-6 col-lg-12">
             <div class="card chart-card">
                 <div class="card-header bg-primary d-flex justify-content-between align-items-center">
-                    <h5 class="card-title text-white mb-0">Monthly Filling Amount</h5>
+                    <h5 class="card-title text-white mb-0">Monthly Collection Amount</h5>
                     <div class="d-flex align-items-center">
                         <label class="text-white me-2 mb-0">Year:</label>
                         <select id="yearSelect" class="form-select form-select-sm" style="width: 120px;">
@@ -171,7 +171,7 @@
         <div class="col-xl-6 col-lg-12">
             <div class="card chart-card">
                 <div class="card-header bg-success d-flex justify-content-between align-items-center">
-                    <h5 class="card-title text-white mb-0">Daily Filling Amount</h5>
+                    <h5 class="card-title text-white mb-0">Daily Collection Amount</h5>
                     <div class="d-flex align-items-center">
                         <label class="text-white me-2 mb-0">Year:</label>
                         <select id="dailyYearSelect" class="form-select form-select-sm" style="width: 100px;">
