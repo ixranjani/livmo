@@ -37,32 +37,28 @@ $isSuperAdmin = auth()->user()->hasRole('superadmin');
                     </a>
                 </li>
                 <!-- End::slide -->
- <!-- Start::slide -->
-                <li class="slide has-sub {{ request()->is('vehicle*') ? 'active open' : '' }}">
-                    <a href="javascript:void(0);" class="side-menu__item {{ request()->is('vehicle*') ? 'active' : '' }}">
-                        <i class="side-menu__icon fa-solid fa-car"></i>
-                        <span class="side-menu__label ">Vehicle</span>
-                        <i class="fe fe-chevron-right side-menu__angle"></i>
-                    </a>
-                    <ul class="slide-menu child1">
-                        <li class="slide">
-                            <a href="{{ route('vehicle_master') }}" class="side-menu__item {{ request()->routeIs('vehicle_master') ? 'active' : '' }}">Master</a>
-                        </li>
-                    </ul>
-                </li>
                 <!-- Start::slide -->
-                <li class="slide has-sub {{ request()->is('monthlypass*') ? 'active open' : '' }}">
-                    <a href="javascript:void(0);" class="side-menu__item {{ request()->is('monthlypass*') ? 'active' : '' }}">
-                        <i class="side-menu__icon fa-solid fa-gas-pump"></i>
-                        <span class="side-menu__label ">Monthly Pass</span>
+                <li class="slide has-sub {{ request()->is('provider*') ? 'active open' : '' }}">
+                    <a href="javascript:void(0);" class="side-menu__item {{ request()->is('provider*') ? 'active' : '' }}">
+                        <i class="side-menu__icon fa-solid fa-car"></i>
+                        <span class="side-menu__label ">Providers</span>
                         <i class="fe fe-chevron-right side-menu__angle"></i>
                     </a>
                     <ul class="slide-menu child1">
                         <li class="slide">
-                            <a href="{{ route('monthlypass_master') }}" class="side-menu__item {{ request()->routeIs('monthlypass_master') ? 'active' : '' }}">Master</a>
+                            <a href="{{ route('provider_master') }}" class="side-menu__item {{ request()->routeIs('provider_master') ? 'active' : '' }}">Master</a>
+                        </li>
+                        
+                        <li class="slide">
+                            <a href="{{ route('provider_create') }}" class="side-menu__item {{ request()->routeIs('provider_create') ? 'active' : '' }}">Add</a>
+                        </li>
+                       
+                        <li class="slide">
+                            <a href="{{ route('provider_verification') }}" class="side-menu__item {{ request()->routeIs('provider_verification') ? 'active' : '' }}">Under Verification</a>
                         </li>
                     </ul>
                 </li>
+               
                 <!-- End::slide -->
 
                
@@ -75,7 +71,13 @@ $isSuperAdmin = auth()->user()->hasRole('superadmin');
                     </a>
                     <ul class="slide-menu child1">
                         <li class="slide">
-                            <a href="{{ route('collection_report_master') }}" class="side-menu__item {{ request()->routeIs('collection_report_master') ? 'active' : '' }}">Collection</a>
+                            <a href="" class="side-menu__item">Appointment Reports</a>
+                        </li>
+                         <li class="slide">
+                            <a href="" class="side-menu__item">Provider Performance</a>
+                        </li>
+                         <li class="slide">
+                            <a href="" class="side-menu__item">Clinic Reports</a>
                         </li>
                      
                     </ul>
@@ -89,8 +91,9 @@ $isSuperAdmin = auth()->user()->hasRole('superadmin');
                     </a>
                     <ul class="slide-menu child1">
                         <li class="slide">
-                            <a href="{{ route('vehicle_type_master') }}" class="side-menu__item {{ request()->routeIs('vehicle_type_master') ? 'active' : '' }}">Vehicle Type</a>
+                            <a href="{{ route('services_master') }}" class="side-menu__item {{ request()->routeIs('services_master') ? 'active' : '' }}">Services</a>
                         </li>
+                       
                     </ul>
                 </li>
                 <!-- End::slide -->

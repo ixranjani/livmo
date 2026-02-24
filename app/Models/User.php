@@ -58,19 +58,4 @@ class User extends Authenticatable
         'deleted_at' => 'datetime'
     ];
 
-    /**
-     * Get the distributor
-     */
-    public function distributor()
-    {
-        return $this->belongsTo(User::class, 'distributor_id');
-    }
-
-    /**
-     * Get the vehicles for the distributor
-     */
-    public function vehicles()
-    {
-        return $this->hasMany(VehicleMaster::class, 'distributor_id');
-    }
 }

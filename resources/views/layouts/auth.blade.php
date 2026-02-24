@@ -10,7 +10,7 @@
     <title>{{ config('app.name', 'Iocl') }}</title>
 
     <!-- Favicon -->
-    <link rel="icon" href="{{url('assets/web')}}/Indian_oil.svg" type="image/x-icon">
+    <link rel="icon" href="{{url('assets/web')}}/livmo-health-logo.svg" type="image/x-icon">
 
     <!-- Main Theme Js -->
     <script src="{{url('assets/web')}}/js/authentication-main.js"></script>

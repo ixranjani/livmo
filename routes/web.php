@@ -5,10 +5,9 @@ use Illuminate\Support\Facades\Auth;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\UsersController;
 use App\Http\Controllers\Web\DashboardController;
-use App\Http\Controllers\Web\VehicleController;
+use App\Http\Controllers\Web\ProviderController;
 use App\Http\Controllers\Web\ReportController;
 use App\Http\Controllers\Web\SettingsController;
-use App\Http\Controllers\Web\MonthlypassController;
 
 /*
 |--------------------------------------------------------------------------
@@ -50,23 +49,19 @@ Route::middleware(['auth', 'superadmin'])->group(function () {
     Route::post('/users/user/delete', [UsersController::class, 'delete_user'])->name('delete_user');
     Route::get('/get-role-permissions/{roleId}', [UsersController::class, 'getRolePermissions'])->name('get.role.permissions');
 
-    Route::group(['prefix' => 'vehicle'], function () {
-        Route::get('/master', [VehicleController::class, 'master'])->name('vehicle_master');
-        Route::get('/table', [VehicleController::class, 'table'])->name('vehicle_table');
-        Route::post('/details', [VehicleController::class, 'details'])->name('vehicle_details');
-        Route::post('/delete', [VehicleController::class, 'delete'])->name('vehicle_delete');
-        Route::post('/update',[VehicleController::class, 'update'])->name('vehicle_update');
-        Route::post('/update_status', [VehicleController::class, 'update_status'])->name('vehicle_update_status');
+
+     Route::group(['prefix' => 'provider'], function () {  
+        Route::get('/master', [ProviderController::class, 'master'])->name('provider_master');
+         Route::get('/create', [ProviderController::class, 'create'])->name('provider_create');
+        Route::post('/store', [ProviderController::class, 'store'])->name('provider_store');
+        Route::get('/table', [ProviderController::class, 'table'])->name('provider_table');
+        Route::post('/verification', [ProviderController::class, 'provider_verification'])->name('provider_verification');
     });
 
-       Route::group(['prefix' => 'monthlypass'], function () {
-        Route::get('/master', [MonthlypassController::class, 'master'])->name('monthlypass_master');
-        Route::get('/table', [MonthlypassController::class, 'table'])->name('monthlypass_table');
-        Route::post('/details', [MonthlypassController::class, 'details'])->name('monthlypass_details');
-        Route::post('/delete', [MonthlypassController::class, 'delete'])->name('monthlypass_delete');
-        Route::post('/update',[MonthlyPassController::class, 'update'])->name('monthlypass_update');
-        Route::post('/update_status', [MonthlypassController::class, 'update_status'])->name('monthlypass_update_status');
-        Route::get('/vehicle_details', [MonthlypassController::class, 'vehicle_details'])->name('get_vehicle_details');
+
+
+       Route::group(['prefix' => 'Appointments'], function () {
+        
 
     });
 
@@ -84,12 +79,13 @@ Route::middleware(['auth', 'superadmin'])->group(function () {
     });
 
     Route::group(['prefix' => 'settings'], function () {
-        Route::group(['prefix' => 'vehicle_type'], function () {
-            Route::get('/master', [SettingsController::class, 'vehicle_type_master'])->name('vehicle_type_master');
-            Route::post('/store', [SettingsController::class, 'vehicle_type_store'])->name('vehicle_type_store');
-            Route::post('/update', [SettingsController::class, 'vehicle_type_update'])->name('vehicle_type_update');
-            Route::post('/delete', [SettingsController::class, 'vehicle_type_delete'])->name('vehicle_type_delete');
-            Route::post('/update_status', [SettingsController::class, 'vehicle_type_update_status'])->name('vehicle_type_update_status');
+        Route::group(['prefix' => 'services'], function () {
+            Route::get('/master', [SettingsController::class, 'services_master'])->name('services_master');
+            Route::post('/store', [SettingsController::class, 'services_store'])->name('services_store');
+            Route::post('/update', [SettingsController::class, 'services_update'])->name('services_update');
+            Route::post('/delete', [SettingsController::class, 'services_delete'])->name('services_delete');
+            Route::post('/update_status', [SettingsController::class, 'services_update_status'])->name('services_update_status');
         });
+       
     });
 });

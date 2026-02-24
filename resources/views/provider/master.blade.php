@@ -34,11 +34,15 @@
                             <thead>
                                 <tr>
                                     <th>S.No</th>
-                                    <th>Vehicle No</th>
-                                    <th>Vehicle Type</th>
-                                    <th>Name</th>
+                                    <th>Provider Name</th>
+                                    <th>Phone</th>
+                                    <th>Email</th>
+                                    <th>Clinic Name</th>
+                                    <th>Verification Status</th>
+                                    <th>Availability Status</th>
+                                    <th>Account Status</th>
+                                    <th>Created Date</th>
                                     <th>Actions</th>
-                                    <th>Status</th>
                                 </tr>
                             </thead>
                             <tbody></tbody>
@@ -67,42 +71,23 @@
             processing: true,
             serverSide: true,
             ajax: {
-                url: "{{ route('vehicle_table') }}",
+                url: "{{ route('provider_table') }}",
                 type: 'GET',
                 error: function(xhr, error, thrown) {
                     console.log('Ajax error:', error);
                 }
             },
-            columns: [{
-                    data: 'DT_RowIndex',
-                    name: 'DT_RowIndex',
-                    orderable: false,
-                    searchable: false
-                },
-                {
-                    data: 'vehicle_no',
-                    name: 'vehicle_no'
-                },
-                {
-                    data: 'vehicle_type',
-                    name: 'vehicle_type.name'
-                },
-                {
-                    data: 'name',
-                    name: 'name'
-                },
-                {
-                    data: 'actions',
-                    name: 'actions',
-                    orderable: false,
-                    searchable: false
-                },
-                {
-                    data: 'status',
-                    name: 'status',
-                    orderable: false,
-                    searchable: false
-                }
+            columns: [
+                { data: 'DT_RowIndex', name: 'DT_RowIndex', orderable: false, searchable: false },
+                { data: 'name', name: 'provider_name' },
+                { data: 'phone', name: 'phone_number' },
+                { data: 'email', name: 'email' },
+                { data: 'clinic_name', name: 'clinic_name' },
+                { data: 'verification_status', name: 'verification_status' },
+                { data: 'availability_status', name: 'availability_status' },
+                { data: 'account_status', name: 'account_status' },
+                { data: 'created_date', name: 'created_at' },
+                { data: 'actions', name: 'actions', orderable: false, searchable: false }
             ],
             pageLength: 50,
             order: [

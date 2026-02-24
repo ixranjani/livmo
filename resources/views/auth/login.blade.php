@@ -8,10 +8,10 @@
     <div class="container-fluid custom-page">
         <div class="row bg-white">
             <!-- The image half -->
-            <div class="col-md-6 col-lg-6 col-xl-7 d-none d-md-flex bg-primary-transparent-3">
+            <div class="col-md-6 col-lg-6 col-xl-7 d-none d-md-flex" style="background-color: #C9DADB;">
                 <div class="row w-100 mx-auto text-center">
                     <div class="col-md-12 col-lg-12 col-xl-12 my-auto mx-auto w-100">
-                        <img src="{{url('assets/web')}}/Indian_oil.svg"
+                        <img src="{{url('assets/web')}}/livmo-health-logo-text.svg"
                             class="my-auto ht-xl-80p wd-md-100p wd-xl-80p mx-auto" alt="logo">
                     </div>
                 </div>
@@ -25,9 +25,9 @@
                             <div class="col-md-10 col-lg-10 col-xl-9 mx-auto">
                                 <div class="card-sigin">
                                     <div class=" d-flex">
-                                        <a href="{{url('')}}" class="header-logo"><img src="{{url('assets/web')}}/autogas.png"
+                                        <a href="{{url('')}}" class="header-logo"><img src="{{url('assets/web')}}/livmo-health-logo.jpeg"
                                             class="desktop-logo " alt="logo">
-                                            <img src="{{url('assets/web')}}/autogas.png"
+                                            <img src="{{url('assets/web')}}/livmo-health-logo.jpeg"
                                             class="desktop-white " alt="logo">
                                         </a>
                                     </div>

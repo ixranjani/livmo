@@ -1,5 +1,5 @@
 <!-- Favicon -->
-<link rel="icon" href="{{url('assets/web')}}/Indian_oil.svg" type="image/x-icon">
+<link rel="icon" href="{{url('assets/web')}}/livmo-health-logo.svg" type="image/x-icon">
 
 <!-- Choices JS -->
 <script src="{{url('assets/web')}}/libs/choices.js/public/assets/scripts/choices.min.js"></script>

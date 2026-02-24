@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+     version="1.1"
+     viewBox="0 0 125.1 128.7">
+
+  <defs>
+    <style>
+      .house { fill: none; stroke: #1747B0; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+      .body { fill: #1747B0; }
+      .hands { fill: #2CA58D; }
+      .head { fill: #2CA58D; }
+      .arms { fill: none; stroke: #1747B0; stroke-width: 6; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- House Roof -->
+  <path class="house"
+        d="M15 55 L62.5 15 L110 55" />
+
+  <!-- Left Supporting Hand -->
+  <path class="hands"
+        d="M20 60 
+           C20 95, 45 115, 62.5 115
+           C45 115, 25 100, 25 75" />
+
+  <!-- Right Supporting Hand -->
+  <path class="hands"
+        d="M105 60 
+           C105 95, 80 115, 62.5 115
+           C80 115, 100 100, 100 75" />
+
+  <!-- Human Body -->
+  <path class="body"
+        d="M62.5 60 
+           C50 70, 50 95, 62.5 105
+           C75 95, 75 70, 62.5 60 Z" />
+
+  <!-- Arms -->
+  <path class="arms"
+        d="M40 70 
+           C50 50, 75 50, 85 70" />
+
+  <!-- Head -->
+  <circle class="head"
+          cx="62.5"
+          cy="55"
+          r="8" />
+
+</svg>

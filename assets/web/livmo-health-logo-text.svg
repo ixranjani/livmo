@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1600 600" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Icon Group -->
+  <g transform="translate(50,50)">
+
+    <!-- Roof -->
+    <path d="M150 220 L350 90 L550 220"
+          fill="none"
+          stroke="#174BB5"
+          stroke-width="25"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <!-- Side Lines -->
+    <line x1="200" y1="200" x2="200" y2="380"
+          stroke="#174BB5"
+          stroke-width="22"
+          stroke-linecap="round"/>
+    <line x1="500" y1="200" x2="500" y2="380"
+          stroke="#174BB5"
+          stroke-width="22"
+          stroke-linecap="round"/>
+
+    <!-- Left Hand -->
+    <path d="M200 270 
+             C110 320, 150 470, 330 500
+             C260 430, 260 350, 310 310
+             C260 300, 220 290, 200 270 Z"
+          fill="#2DAE95"/>
+
+    <!-- Right Hand -->
+    <path d="M500 270 
+             C590 320, 550 470, 370 500
+             C440 430, 440 350, 390 310
+             C440 300, 480 290, 500 270 Z"
+          fill="#2DAE95"/>
+
+    <!-- Head -->
+    <circle cx="350" cy="250" r="38" fill="#2DAE95"/>
+
+    <!-- Body -->
+    <path d="M300 290
+             C250 370, 330 420, 350 470
+             C370 420, 450 370, 400 290
+             C360 330, 340 330, 300 290 Z"
+          fill="#174BB5"/>
+
+  </g>
+
+  <!-- Text Section -->
+  <g transform="translate(750,260)">
+    <text x="0" y="0"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="110"
+          font-weight="700"
+          fill="#174BB5">
+          Livmo Health
+    </text>
+
+    <text x="0" y="70"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="40"
+          fill="#000000">
+          Care For Your Loved Ones, Wherever You Are
+    </text>
+  </g>
+
+</svg>

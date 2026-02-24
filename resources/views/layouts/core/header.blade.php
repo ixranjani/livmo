@@ -113,7 +113,7 @@
                         <span class="text-white fw-bold" style="font-size:14px;letter-spacing: 2.5px;">{{ ucfirst(auth()->user()->username) }}  <br/>  <span class="text-white fw-normal" style="font-size:10px;letter-spacing: 2.5px;">( {{ ucfirst(auth()->user()->roles->value('name')) }} )</span></span>
                              
                             
-                             <img src="{{url('assets/web')}}/Indian_oil.svg" alt="img" width="37" height="37" class="rounded-circle" style="    border: 1px solid #fff;background-color: #fff;"> 
+                             <img src="{{url('assets/web')}}/livmo-health-logo.svg" alt="img" width="37" height="37" class="rounded-circle" style="    border: 1px solid #fff;background-color: #fff;"> 
                         </a>
                         <!-- End::header-link|dropdown-toggle -->
                         <ul class="main-header-dropdown dropdown-menu pt-0 header-profile-dropdown dropdown-menu-end main-profile-menu" aria-labelledby="mainHeaderProfile">
