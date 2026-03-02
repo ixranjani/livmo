@@ -8,6 +8,7 @@ use App\Http\Controllers\Web\DashboardController;
 use App\Http\Controllers\Web\ProviderController;
 use App\Http\Controllers\Web\ReportController;
 use App\Http\Controllers\Web\SettingsController;
+use App\Http\Controllers\Web\VisibilityController;
 
 /*
 |--------------------------------------------------------------------------
@@ -58,12 +59,23 @@ Route::middleware(['auth', 'superadmin'])->group(function () {
         Route::post('/verification', [ProviderController::class, 'provider_verification'])->name('provider_verification');
     });
 
+     Route::group(['prefix' => 'visibility'], function () {
+        Route::get('/master', [VisibilityController::class, 'master'])->name('visibility_master');
+        Route::get('/add', [VisibilityController::class, 'add'])->name('visibility_add');
+        Route::post('/store', [VisibilityController::class, 'store'])->name('visibility_store');
+        Route::get('/table', [VisibilityController::class, 'table'])->name('visibility_table');
+        Route::post('/update_status', [VisibilityController::class, 'update_status'])->name('visibility_update_status');
+        Route::post('/delete', [VisibilityController::class, 'delete'])->name('visibility_delete');
+        Route::get('/edit/{id}', [VisibilityController::class, 'edit'])->name('visibility_edit');
+        Route::put('/update/{id}', [VisibilityController::class, 'update'])->name('visibility_update');
+    });
+
 
 
        Route::group(['prefix' => 'Appointments'], function () {
         
 
-    });
+    }); 
 
     Route::group(['prefix' => 'report'], function () {
                 Route::group(['prefix' => 'collection'], function () {

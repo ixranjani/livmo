@@ -55,6 +55,18 @@
 </style>
 
 <div class="container-fluid">
+     <!-- BreadCrumbs -->
+    <div class="d-md-flex d-block align-items-center justify-content-between my-4 page-header-breadcrumb">
+        <div class="my-auto">
+            <h5 class="page-title fs-21 mb-1">{{$page_title}}</h5>
+            <nav>
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="javascript:void(0);">{{$page_main_title}}</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">{{$page_title}}</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
 <div class="card shadow-sm">
 <div class="card-header bg-white">
 <h5 class="mb-0">Add Provider</h5>

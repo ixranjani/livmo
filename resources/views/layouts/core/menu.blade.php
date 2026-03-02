@@ -61,7 +61,25 @@ $isSuperAdmin = auth()->user()->hasRole('superadmin');
                
                 <!-- End::slide -->
 
-               
+                <!-- Start::slide -->
+                <li class="slide has-sub {{ request()->is('visibility*') ? 'active open' : '' }}">
+                    <a href="javascript:void(0);" class="side-menu__item {{ request()->is('visibility*') ? 'active' : '' }}">
+                        <i class="side-menu__icon fa-solid fa-car"></i>
+                        <span class="side-menu__label ">Admin Visibility</span>
+                        <i class="fe fe-chevron-right side-menu__angle"></i>
+                    </a>
+                    <ul class="slide-menu child1">
+                        <li class="slide">
+                            <a href="{{ route('visibility_master') }}" class="side-menu__item {{ request()->routeIs('visibility_master') ? 'active' : '' }}">Master</a>
+                        </li>
+                        
+                        <li class="slide">
+                            <a href="{{ route('visibility_add') }}" class="side-menu__item {{ request()->routeIs('visibility_add') ? 'active' : '' }}">Add</a>
+                        </li>
+                       
+                       
+                    </ul>
+                </li>
                 <!-- End::slide --> 
                 <li class="slide has-sub {{ request()->is('report*') ? 'active open' : '' }}">
                     <a href="javascript:void(0);" class="side-menu__item {{ request()->is('report*') ? 'active' : '' }}">
