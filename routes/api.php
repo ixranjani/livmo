@@ -12,6 +12,7 @@ use App\Http\Controllers\Api\LoggingController;
 
 use App\Http\Controllers\Api\RegistrationController;
 use App\Http\Controllers\Api\ServiceController;
+use App\Http\Controllers\Api\VisibilityController;
 
 /*
 |--------------------------------------------------------------------------
@@ -37,6 +38,9 @@ use App\Http\Controllers\Api\ServiceController;
     Route::get('/service-modes', [ServiceController::class, 'serviceModes']);
 
     });
+    
+    Route::get('/visibilityprogramlist', [VisibilityController::class, 'visibilityprogramlist']);
+
      Route::post('/login', [AuthController::class, 'login']);
      Route::post('/provider/loginverifyOtp', [AuthController::class, 'loginverifyOtp']);
 
